@@ -2380,7 +2380,7 @@
         ctx.globalAlpha = 1;
       }
       var a1 = (idx + 1 < seq.length) ? nxt.def.angle : nxt.def.angle + 360;
-      var ang = Math.round((cur.def.angle + (a1 - cur.def.angle) * frac) % 360);
+      var ang = Math.round(cur.def.angle + (a1 - cur.def.angle) * frac) % 360;
       var x = (st % 1.6) / 1.6 * W;
       ctx.fillStyle = "rgba(64,255,160,0.35)"; ctx.fillRect(x - 9, 0, 26, H - 54);
       ctx.fillStyle = GREEN; ctx.fillRect(x, 0, 4, H - 54);
