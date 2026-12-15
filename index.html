@@ -221,6 +221,8 @@
       .fig-card h3 { font-size: 15px; margin: 0 0 6px; }
       .fig-card p { font-size: 13px; color: var(--ink-soft); margin: 8px 0 0; line-height: 1.6; }
       .fig-card svg { width: 100%; height: auto; display: block; }
+    .fig-card img.line-art { width: 100%; height: auto; display: block; background: #fff; border-radius: 8px; }
+    .fig-card video.gait-video { width: 100%; max-width: 320px; height: auto; display: block; margin: 0 auto; border-radius: 8px; background: #000; }
       .fig-card .cap { font-size: 11.5px; font-weight: 900; letter-spacing: .06em; color: var(--gold); margin: 0 0 8px; }
 
       /* ---------- gait focus (rolling gait explainer) ---------- */
@@ -704,6 +706,25 @@
                   <text x="36" y="18" font-size="12" font-weight="700" fill="var(--ink)">罰の重さ</text>
                 </svg>
                 <p>3標準とも「逸脱は、その程度と健康・福祉への影響に正確に比例して罰する」が原則。失格は別枠：FCIは攻撃的／過度に臆病・明らかな異常、AKCは体重14ポンド超。</p>
+              </div>
+            </div>
+            <h2 style="margin-top:22px;">輪郭の線画と歩様の実物</h2>
+            <p class="sub">模式図（図1・図2）の当たり付けを、実際の輪郭と動きで確かめるための図版です。</p>
+            <div class="fig-grid">
+              <div class="fig-card">
+                <p class="cap">図4 ― 横姿　○ 好ましい</p>
+                <img class="line-art" src="gait-figures/front-oblique.png" alt="ペキニーズの横姿の線画。頭頂部から背、尾へ一つのラインに収まる好ましい輪郭" loading="lazy">
+                <p>標準では首は<strong>比較的短く、太い</strong>とされます。頭はその短い首の先で前躯に近く収まり、肩は後方へ傾斜して体へ滑らかに付き、肘は体に近く、胸は前肢間に深く吊り下がり、前肢は<strong>少し湾曲した前肢</strong>として肋を収めます。これらを合わせて考えれば、頭だけが背のラインより上へ飛び出す形にはならず、<strong>頭頂部から背、尾へ一つのライン</strong>に収まります。</p>
+              </div>
+              <div class="fig-card">
+                <p class="cap">図5 ― 後ろ姿　○ 好ましい</p>
+                <img class="line-art" src="gait-figures/rear-right.png" alt="ペキニーズの後ろ姿の線画。低く横に広い好ましい輪郭、尾が背に乗る" loading="lazy">
+                <p>後ろから見るのは<strong>低く横に広い輪郭と、背に乗る尾</strong>。後方は細く軽く、前方の充実との対比が、肩の上でのわずかなロールを生む構成になります。</p>
+              </div>
+              <div class="fig-card">
+                <p class="cap">動画 ― 歩様（角度で見え方が変わる）</p>
+                <video class="gait-video" controls preload="none" playsinline poster="gait-figures/gait-poster.jpg" src="gait-figures/gait.mp4"></video>
+                <p>図1の模式図の<strong>実物</strong>。横（トップライン）→斜め前（前躯の輪郭）→正面（近づく動き）の順に、0.25倍速で見る。角度を変えると、見える動きが変わる。</p>
               </div>
             </div>
           </div>
@@ -2472,5 +2493,5 @@
 })();
 
 </script>
-</body>
+<script src="gait-assets.js"></script></body>
 </html>
